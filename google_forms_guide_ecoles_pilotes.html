@@ -1,0 +1,156 @@
+
+<style>
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1rem 0 2rem; font-size: 14px; color: var(--color-text-primary); }
+  .header-card { background: #0B1F4B; border-radius: var(--border-radius-lg); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+  .header-card h1 { margin: 0 0 4px; font-size: 18px; font-weight: 500; color: #fff; }
+  .header-card p { margin: 0; font-size: 13px; color: #CADCFC; }
+  .step-row { display: flex; gap: 12px; margin-bottom: 1rem; align-items: flex-start; }
+  .step-num { min-width: 28px; height: 28px; border-radius: 50%; background: #F5A623; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; color: #0B1F4B; flex-shrink: 0; margin-top: 1px; }
+  .step-body { flex: 1; }
+  .step-body strong { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+  .step-body p { margin: 2px 0 0; font-size: 13px; color: var(--color-text-secondary); line-height: 1.5; }
+  .section-block { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); margin-bottom: 1rem; overflow: hidden; }
+  .section-header { background: #0B1F4B; padding: 10px 16px; display: flex; align-items: center; gap: 10px; }
+  .section-num { background: #F5A623; color: #0B1F4B; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 20px; }
+  .section-title { color: #fff; font-size: 14px; font-weight: 500; }
+  .section-desc { color: #CADCFC; font-size: 11px; margin-left: auto; font-style: italic; }
+  .fields-list { padding: 10px 16px; background: var(--color-background-primary); }
+  .field-row { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 0.5px solid var(--color-border-tertiary); }
+  .field-row:last-child { border-bottom: none; }
+  .field-name { flex: 1; font-size: 13px; color: var(--color-text-primary); }
+  .field-type { font-size: 11px; padding: 2px 8px; border-radius: 20px; white-space: nowrap; }
+  .type-text { background: var(--color-background-info); color: var(--color-text-info); }
+  .type-long { background: var(--color-background-secondary); color: var(--color-text-secondary); }
+  .type-upload { background: var(--color-background-warning); color: var(--color-text-warning); }
+  .type-number { background: var(--color-background-success); color: var(--color-text-success); }
+  .type-choice { background: var(--color-background-danger); color: var(--color-text-danger); }
+  .type-date { background: #EEEDFE; color: #3C3489; }
+  .tips-card { background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-top: 1.5rem; }
+  .tips-card h3 { margin: 0 0 10px; font-size: 13px; font-weight: 500; color: var(--color-text-secondary); letter-spacing: 0.05em; }
+  .tip-row { display: flex; gap: 8px; margin-bottom: 6px; font-size: 13px; color: var(--color-text-primary); align-items: flex-start; }
+  .tip-check { color: #3B6D11; font-size: 14px; flex-shrink: 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.25rem; }
+  .legend-item { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--color-text-secondary); }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; }
+  .cta-btn { display: block; text-align: center; background: #0B1F4B; color: #fff; border-radius: var(--border-radius-md); padding: 10px 20px; font-size: 14px; font-weight: 500; margin-top: 1.5rem; cursor: pointer; border: none; width: 100%; }
+  .cta-btn:hover { background: #1A3A6B; }
+  .update-badge { font-size: 10px; padding: 1px 6px; border-radius: 20px; background: #FAEEDA; color: #633806; margin-left: 6px; }
+</style>
+<div class="wrap">
+  <div class="header-card">
+    <h1>Formulaire Google Forms — Projet Écoles Pilotes</h1>
+    <p>Guide de création · UNIVERS VIE-ÉCOLES · Groupe GAIN</p>
+  </div>
+
+  <div style="margin-bottom:1.25rem;">
+    <div class="step-row"><div class="step-num">1</div><div class="step-body"><strong>Ouvrir Google Forms</strong><p>Va sur <span style="color:var(--color-text-info)">forms.google.com</span> → clique sur le "+" pour créer un nouveau formulaire.</p></div></div>
+    <div class="step-row"><div class="step-num">2</div><div class="step-body"><strong>Titre & description du formulaire</strong><p>Titre : <em>«Fiche de renseignement — UNIVERS VIE-ÉCOLES»</em><br>Description : <em>«Ce formulaire vous permet de renseigner les informations de votre établissement à distance. Les données seront intégrées à votre interface UNIVERS VIE-ÉCOLES avant notre arrivée.»</em></p></div></div>
+    <div class="step-row"><div class="step-num">3</div><div class="step-body"><strong>Activer les sections</strong><p>Clique sur l'icône <strong>=</strong> (Ajouter une section) entre chaque groupe de questions.</p></div></div>
+    <div class="step-row"><div class="step-num">4</div><div class="step-body"><strong>Activer l'upload de fichiers</strong><p>Pour les champs image/document : type de question → <em>«Chargement de fichier»</em>. Nécessite un compte Google connecté.</p></div></div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#185FA5"></div>Texte court</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#888780"></div>Texte long</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#BA7517"></div>Upload fichier/image</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#3B6D11"></div>Nombre</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#A32D2D"></div>Choix multiple / Cases</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#3C3489"></div>Date</div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 1</span>
+      <span class="section-title">Informations générales de l'école</span>
+      <span class="section-desc">Identité & présentation</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Nom de l'établissement</span><span class="field-type type-text">Texte court</span></div>
+      <div class="field-row"><span class="field-name">Localisation / Adresse</span><span class="field-type type-text">Texte court</span></div>
+      <div class="field-row"><span class="field-name">Contact principal (email)</span><span class="field-type type-text">Email</span></div>
+      <div class="field-row"><span class="field-name">Téléphone</span><span class="field-type type-text">Texte court</span></div>
+      <div class="field-row"><span class="field-name">Photo principale de l'établissement</span><span class="field-type type-upload">Upload image</span></div>
+      <div class="field-row"><span class="field-name">Brève description (200 caractères max)</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Description complète (histoire, vision, valeurs, atouts)</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Date de création</span><span class="field-type type-date">Date</span></div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 2</span>
+      <span class="section-title">Infrastructures</span>
+      <span class="section-desc">3 infrastructures max</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Images des infrastructures (3 à 5 images)</span><span class="field-type type-upload">Upload images</span></div>
+      <div class="field-row"><span class="field-name">Description détaillée de chaque infrastructure</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Nombre d'infrastructures à documenter</span><span class="field-type type-choice">Choix multiple</span></div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 3</span>
+      <span class="section-title">Performance académique</span>
+      <span class="section-desc">Résultats & diplômes</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Effectif moyen par classe</span><span class="field-type type-number">Nombre</span></div>
+      <div class="field-row"><span class="field-name">Résultats aux examens — Année 1</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Résultats aux examens — Année 2</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Résultats aux examens — Année 3</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Cycles et diplômes proposés</span><span class="field-type type-choice">Cases à cocher</span></div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 4</span>
+      <span class="section-title">Services et offres pédagogiques</span>
+      <span class="section-desc">Activités & conditions</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Services extrascolaires par ordre d'enseignement</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Images illustratives des services</span><span class="field-type type-upload">Upload images</span></div>
+      <div class="field-row"><span class="field-name">Conditions d'intégration / d'admission</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Tenues exigées avec jours d'utilisation</span><span class="field-type type-long">Texte long</span></div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 5</span>
+      <span class="section-title">Contenus à actualiser régulièrement</span>
+      <span class="section-desc">Mise à jour périodique</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Coulisse de l'excellence <span class="update-badge">Chaque trimestre</span></span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Visites guidées disponibles</span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Événements <span class="update-badge">Chaque mois</span></span><span class="field-type type-long">Texte long</span></div>
+      <div class="field-row"><span class="field-name">Actualités et faits scolaires <span class="update-badge">Toutes les 2 semaines</span></span><span class="field-type type-long">Texte long</span></div>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <div class="section-header">
+      <span class="section-num">Section 6</span>
+      <span class="section-title">Documents</span>
+      <span class="section-desc">Fichiers officiels</span>
+    </div>
+    <div class="fields-list">
+      <div class="field-row"><span class="field-name">Fiches de renseignement / inscription</span><span class="field-type type-upload">Upload fichier</span></div>
+      <div class="field-row"><span class="field-name">Images des cérémonies de remise de diplômes</span><span class="field-type type-upload">Upload images</span></div>
+    </div>
+  </div>
+
+  <div class="tips-card">
+    <h3>CONSEILS À AJOUTER EN FIN DE FORMULAIRE</h3>
+    <div class="tip-row"><span class="tip-check">✓</span><span>Remplir le formulaire complètement avant notre arrivée sur le terrain.</span></div>
+    <div class="tip-row"><span class="tip-check">✓</span><span>Utiliser des descriptions claires, précises et sans fautes.</span></div>
+    <div class="tip-row"><span class="tip-check">✓</span><span>Fournir des images de bonne qualité (minimum 1 Mo, fond net).</span></div>
+    <div class="tip-row"><span class="tip-check">✓</span><span>Respecter les fréquences de mise à jour indiquées pour la Section 5.</span></div>
+  </div>
+
+  <button class="cta-btn" onclick="sendPrompt('Peux-tu rédiger le texte de description à mettre en tête de chaque section du formulaire Google Forms ?')">Rédiger les descriptions de chaque section ↗</button>
+</div>
